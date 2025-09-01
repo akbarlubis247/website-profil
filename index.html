@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Profil Elegan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Profil Saya</h1>
+            <nav>
+                <ul>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#media">Media Sosial</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="profil">
+        <div class="container profil">
+            <!-- Foto Profil yang bisa di-zoom -->
+            <img id="fotoProfil" src="potoprofil.jpg" alt="Foto Profil Akbar Rafliansyah">
+
+            <h2>Akbar Rafliansyah</h2>
+            <p>Halo! Selamat datang di website pribadi saya.</p>
+        </div>
+    </section>
+
+    <!-- Modal Zoom -->
+    <div id="modalFoto" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="imgZoom">
+    </div>
+
+    <section id="media">
+        <div class="container media">
+            <h2>Media Sosial & Donasi</h2>
+            <div class="buttons">
+                <a href="https://www.instagram.com/mua_fs?igsh=bzcyNmY3eDFqNDRz" target="_blank" class="btn instagram">Instagram</a>
+                <a href="https://www.tiktok.com/@mffss7?is_from_webapp=1&sender_device=pc" target="_blank" class="btn tiktok">TikTok</a>
+                <a href="https://youtube.com/@akbarrafliansyah421?si=UE17cNaNposeSuoG" target="_blank" class="btn youtube">YouTube</a>
+                <a href="https://saweria.co/Mafis" target="_blank" class="btn saweria">Saweria</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Akbar Rafliansyah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const modal = document.getElementById("modalFoto");
+        const img = document.getElementById("fotoProfil");
+        const modalImg = document.getElementById("imgZoom");
+        const close = document.getElementsByClassName("close")[0];
+
+        img.onclick = function() {
+            modal.style.display = "block";
+            modalImg.src = this.src;
+        }
+
+        close.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        modal.onclick = function(e) {
+            if(e.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

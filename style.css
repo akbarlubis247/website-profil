@@ -1,0 +1,197 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body dan container */
+body {
+    background: #FAF9F6; /* off-white */
+    color: #333333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #F5F5DC, #EAE7DC);
+    color: #1E1E1E;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #C19A6B; /* light gold */
+}
+
+/* Profil Section */
+.profil {
+    background: #EAE7DC; /* sekunder */
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.profil img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+    border: 4px solid #003366; /* navy */
+    cursor: pointer;
+}
+
+.profil h2 {
+    margin-bottom: 10px;
+    color: #1E1E1E;
+}
+
+.profil p {
+    color: #333333;
+}
+
+/* Media Section */
+.media {
+    background: #D6CCC2; /* sekunder variasi */
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.media h2 {
+    margin-bottom: 30px;
+    color: #1E1E1E;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: #FAF9F6;
+    font-weight: bold;
+    transition: transform 0.3s ease, background 0.3s ease;
+    display: inline-block;
+}
+
+/* Efek Zoom-Out Saat Hover */
+.btn:hover {
+    transform: scale(0.95);
+}
+
+/* Warna Tombol Per Opsi */
+.instagram { 
+    background: linear-gradient(45deg, #FFD93D, #FFB347, #FF6B6B);
+    color: #18181B; 
+}
+
+.instagram:hover { 
+    background: linear-gradient(45deg, #FFE766, #FFC371, #FF8585); 
+}
+
+.tiktok { 
+    background: #000000; 
+    color: #FFFFFF;
+}
+.tiktok:hover { 
+    background: #222222; 
+}
+
+.youtube { 
+    background: #FF0000; 
+    color: #FFFFFF;
+}
+.youtube:hover { 
+    background: #FF3333; 
+}
+
+.saweria { 
+    background: #FFD93D; 
+    color: #18181B;
+}
+.saweria:hover { 
+    background: #FFE766; 
+}
+
+/* Footer */
+footer {
+    background: #F5F5DC;
+    color: #333333;
+    padding: 20px 0;
+    margin-top: 50px;
+    border-top: 1px solid #D6CCC2;
+}
+
+/* Modal Foto Profil */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from {transform: scale(0.7);}
+    to {transform: scale(1);}
+}
+
+.close {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #ccc;
+}
